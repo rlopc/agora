@@ -5,11 +5,11 @@ description = "Local room where a user coordinates AI coding agents"
 license = "MIT"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi>=0.163.1",
-    "httpx>=0.28",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
     "mcp>=2.3",
-    "tomlkit>=0.15.2",
-    "uvicorn>=0.54",
+    "tomlkit>=0.15.3",
+    "uvicorn>=0.55.0",
 ]
 
 [project.scripts]
@@ -26,12 +26,12 @@ agora-permission = "agora.agents.permission:main_permission"
 [dependency-groups]
 dev = [
     "pytest>=9.2",
-    "httpx>=0.28",
-    "import-linter>=2.16",
+    "httpx>=0.29.0",
+    "import-linter>=2.17",
     "pyright[nodejs]>=1.1.414",
     "pre-commit>=4.7",
     "pre-commit-hooks>=6.0",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
     "codespell>=2.4.3",
     "pytest-cov>=7.1.0",
 ]
